@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Validation.Failed"><value>Validation failed.</value></data>
+  <data name="Person.Name.Required"><value>{0} is required.</value></data>
+  <data name="Person.Name.Length"><value>{0} must be between 2 and 50 characters.</value></data>
+  <data name="Person.Name.Alphabet"><value>{0} must contain only Georgian or only Latin letters.</value></data>
+  <data name="Person.PersonalNumber.Invalid"><value>Personal number must be exactly 11 digits.</value></data>
+  <data name="Person.PersonalNumber.Duplicate"><value>A person with this personal number already exists.</value></data>
+  <data name="Person.BirthDate.MinAge"><value>Person must be at least {0} years old.</value></data>
+  <data name="Person.Phone.Length"><value>Phone number must be between 4 and 50 characters.</value></data>
+  <data name="Person.Relation.Self"><value>A person cannot be related to themselves.</value></data>
+  <data name="Person.Relation.Duplicate"><value>This relation already exists.</value></data>
+  <data name="Person.Relation.NotFound"><value>Relation not found.</value></data>
+  <data name="Person.NotFound"><value>Person not found.</value></data>
+  <data name="City.NotFound"><value>City not found.</value></data>
+  <data name="Image.Invalid"><value>Invalid image file.</value></data>
+  <data name="Server.Error"><value>An unexpected error occurred.</value></data>
+</root>

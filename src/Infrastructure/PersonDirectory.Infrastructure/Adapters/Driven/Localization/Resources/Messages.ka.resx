@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Validation.Failed"><value>ვალიდაცია ვერ გაიარა.</value></data>
+  <data name="Person.Name.Required"><value>{0} სავალდებულოა.</value></data>
+  <data name="Person.Name.Length"><value>{0} უნდა იყოს 2-დან 50 სიმბოლომდე.</value></data>
+  <data name="Person.Name.Alphabet"><value>{0} უნდა შეიცავდეს მხოლოდ ქართულ ან მხოლოდ ლათინურ ასოებს.</value></data>
+  <data name="Person.PersonalNumber.Invalid"><value>პირადი ნომერი უნდა შედგებოდეს ზუსტად 11 ციფრისგან.</value></data>
+  <data name="Person.PersonalNumber.Duplicate"><value>ამ პირადი ნომრით პირი უკვე არსებობს.</value></data>
+  <data name="Person.BirthDate.MinAge"><value>პირი უნდა იყოს მინიმუმ {0} წლის.</value></data>
+  <data name="Person.Phone.Length"><value>ტელეფონის ნომერი უნდა იყოს 4-დან 50 სიმბოლომდე.</value></data>
+  <data name="Person.Relation.Self"><value>პირი ვერ იქნება დაკავშირებული საკუთარ თავთან.</value></data>
+  <data name="Person.Relation.Duplicate"><value>კავშირი უკვე არსებობს.</value></data>
+  <data name="Person.Relation.NotFound"><value>კავშირი ვერ მოიძებნა.</value></data>
+  <data name="Person.NotFound"><value>ფიზიკური პირი ვერ მოიძებნა.</value></data>
+  <data name="City.NotFound"><value>ქალაქი ვერ მოიძებნა.</value></data>
+  <data name="Image.Invalid"><value>არასწორი სურათის ფაილი.</value></data>
+  <data name="Server.Error"><value>დაფიქსირდა მოულოდნელი შეცდომა.</value></data>
+</root>

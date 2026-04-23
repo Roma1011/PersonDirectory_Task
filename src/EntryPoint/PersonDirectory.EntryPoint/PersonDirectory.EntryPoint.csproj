@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>PersonDirectory.EntryPoint</RootNamespace>
+    <AssemblyName>PersonDirectory.EntryPoint</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="DiÆon" Version="1.0.5" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.10">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="9.0.4" />
+    <PackageReference Include="Swashbuckle.AspNetCore.Annotations" Version="9.0.4" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Core\PersonDirectory.Core\PersonDirectory.Core.csproj" />
+    <ProjectReference Include="..\..\Infrastructure\PersonDirectory.Infrastructure\PersonDirectory.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>
